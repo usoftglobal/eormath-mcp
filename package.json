@@ -10,8 +10,8 @@
     "./mcp": "./src/mcp.js"
   },
   "bin": {
-    "eormath-mcp": "./bin/cli.js",
-    "eormath": "./bin/cli.js"
+    "eormath-mcp": "bin/cli.js",
+    "eormath": "bin/cli.js"
   },
   "files": [
     "bin",
@@ -40,7 +40,7 @@
   "homepage": "https://eormath.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/usoftglobal/eormath-mcp.git"
+    "url": "git+https://github.com/usoftglobal/eormath-mcp.git"
   },
   "bugs": {
     "url": "https://github.com/usoftglobal/eormath-mcp/issues"
