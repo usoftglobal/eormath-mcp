@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.usoftglobal/eormath-mcp",
+  "description": "Global Employer of Record (Deel, Remote, Oyster, Rippling) vs. local entity TCO, 13th-month salary, and statutory employer tax calculator across 42 countries.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/usoftglobal/eormath-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://eormath.com",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "eormath-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

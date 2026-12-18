@@ -1,0 +1,2305 @@
+{
+  "schemaVersion": "2026.12",
+  "source": "https://eormath.com",
+  "countries": [
+    {
+      "slug": "uk",
+      "name": "United Kingdom",
+      "iso2": "GB",
+      "region": "Europe",
+      "currencyCode": "GBP",
+      "currencySymbol": "£",
+      "usdToLocalRate": 0.785,
+      "defaultSalaryUsd": 95000,
+      "employerContributions": [
+        {
+          "name": "Employer Class 1 National Insurance",
+          "category": "social",
+          "ratePct": 15,
+          "thresholdLocal": 5000,
+          "appliesToBonus": true,
+          "note": "15.0% above £5,000 annual Secondary Threshold (post-April 2025 Autumn Budget reform)."
+        },
+        {
+          "name": "Auto-Enrolment Workplace Pension (min.)",
+          "category": "pension",
+          "ratePct": 3,
+          "thresholdLocal": 6240,
+          "annualCapLocal": 50270,
+          "appliesToBonus": true,
+          "note": "Statutory minimum 3% on qualifying earnings band (£6,240–£50,270); tech market often matches 4%–5%."
+        },
+        {
+          "name": "Employers' Liability & Statutory Levy Est.",
+          "category": "workers_comp",
+          "ratePct": 0.25,
+          "appliesToBonus": false,
+          "note": "Mandatory ELCI insurance allocation (Apprenticeship Levy 0.5% applies only if EOR UK payroll > £3M)."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "None (12 monthly payments)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "No statutory 13th month salary in the UK; performance bonuses are contractual."
+      },
+      "statutoryLeaveDays": 20,
+      "publicHolidays": 8,
+      "severanceAndNotice": "Statutory notice 1 week per year of service (up to 12 weeks); contractual notice typically 1–3 months. Statutory redundancy applies after 2 years.",
+      "typicalOnboardingDays": "3–5 business days",
+      "eorComplexity": "Standard",
+      "sourceNotes": "HMRC National Insurance Rates 2026/27 & The Pensions Regulator Auto-Enrolment Thresholds."
+    },
+    {
+      "slug": "germany",
+      "name": "Germany",
+      "iso2": "DE",
+      "region": "Europe",
+      "currencyCode": "EUR",
+      "currencySymbol": "€",
+      "usdToLocalRate": 0.925,
+      "defaultSalaryUsd": 95000,
+      "employerContributions": [
+        {
+          "name": "Statutory Pension Insurance (Rentenversicherung)",
+          "category": "pension",
+          "ratePct": 9.3,
+          "annualCapLocal": 101400,
+          "appliesToBonus": true,
+          "note": "9.3% employer half up to unified €101,400/yr 2026 Beitragsbemessungsgrenze (rising to €106,200/yr in 2027)."
+        },
+        {
+          "name": "Statutory Health Insurance (Krankenversicherung)",
+          "category": "health",
+          "ratePct": 8.55,
+          "annualCapLocal": 69750,
+          "appliesToBonus": true,
+          "note": "7.3% base + ~1.25% employer half of avg Zusatzbeitrag, capped at €69,750/yr in 2026 (rising to €76,500/yr in 2027)."
+        },
+        {
+          "name": "Long-Term Care Insurance (Pflegeversicherung)",
+          "category": "health",
+          "ratePct": 1.8,
+          "annualCapLocal": 69750,
+          "appliesToBonus": true,
+          "note": "1.80% employer share capped at health ceiling (€69,750/yr in 2026; €76,500/yr in 2027; Saxony differs slightly)."
+        },
+        {
+          "name": "Unemployment Insurance (Arbeitslosenversicherung)",
+          "category": "unemployment",
+          "ratePct": 1.3,
+          "annualCapLocal": 101400,
+          "appliesToBonus": true,
+          "note": "1.30% employer half up to €101,400/yr 2026 pension ceiling (€106,200/yr in 2027)."
+        },
+        {
+          "name": "U1/U2/U3 Insolvency & Berufsgenossenschaft",
+          "category": "workers_comp",
+          "ratePct": 1.15,
+          "annualCapLocal": 101400,
+          "appliesToBonus": true,
+          "note": "Sickness/maternity/insolvency levies (U1/U2/U3) plus statutory occupational accident insurance."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "Contractual (12 months statutory)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "13th-month Weihnachtsgeld is common in collective agreements (Tarifvertrag) but not mandated by federal statute."
+      },
+      "statutoryLeaveDays": 20,
+      "publicHolidays": 10,
+      "severanceAndNotice": "Statutory notice starts at 4 weeks (up to 7 months by tenure); KSchG dismissal protection applies strictly after 6 months if >10 employees. Note AÜG 18-month EOR labor-leasing limit.",
+      "typicalOnboardingDays": "7–14 business days",
+      "eorComplexity": "High",
+      "sourceNotes": "Deutsche Rentenversicherung & Bundesministerium für Arbeit und Soziales (BMAS) 2026 BBG schedules."
+    },
+    {
+      "slug": "france",
+      "name": "France",
+      "iso2": "FR",
+      "region": "Europe",
+      "currencyCode": "EUR",
+      "currencySymbol": "€",
+      "usdToLocalRate": 0.925,
+      "defaultSalaryUsd": 88000,
+      "employerContributions": [
+        {
+          "name": "Health, Maternity & Disability (URSSAF)",
+          "category": "health",
+          "ratePct": 13,
+          "appliesToBonus": true,
+          "note": "13.0% uncapped (reduced 7.0% rate applies only below 2.5× SMIC)."
+        },
+        {
+          "name": "Capped State Pension (Assurance Vieillesse)",
+          "category": "pension",
+          "ratePct": 8.55,
+          "annualCapLocal": 48060,
+          "appliesToBonus": true,
+          "note": "8.55% up to 1× PASS (~€48,060 est. 2026) plus 2.02% uncapped below."
+        },
+        {
+          "name": "Uncapped State Pension & CSA",
+          "category": "pension",
+          "ratePct": 2.32,
+          "appliesToBonus": true,
+          "note": "2.02% uncapped old-age pension + 0.30% Solidarity Autonomy Contribution."
+        },
+        {
+          "name": "Family Allowances (Allocations Familiales)",
+          "category": "social",
+          "ratePct": 5.25,
+          "appliesToBonus": true,
+          "note": "5.25% uncapped above 3.5× SMIC (3.45% below threshold)."
+        },
+        {
+          "name": "AGIRC-ARRCO Complementary Pension (T1/T2 avg)",
+          "category": "pension",
+          "ratePct": 7.8,
+          "annualCapLocal": 384480,
+          "appliesToBonus": true,
+          "note": "Blended employer share (4.72% T1 up to PASS; 12.95% T2 between 1×–8× PASS) incl. CEG/CET."
+        },
+        {
+          "name": "Unemployment, AGS & Work Accident/FNAL",
+          "category": "unemployment",
+          "ratePct": 6.2,
+          "annualCapLocal": 192240,
+          "appliesToBonus": true,
+          "note": "4.05% unemployment + 0.25% AGS (capped at 4× PASS) + ~1.9% work injury, FNAL, and training taxes."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "Convention Collective dependent",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "No universal federal 13th month, though Syntec/CBA agreements often mandate a vacation prime (~1% of annual pay)."
+      },
+      "statutoryLeaveDays": 25,
+      "publicHolidays": 11,
+      "severanceAndNotice": "Strict Labor Code dismissal rules; 1–3 months notice typical. Statutory severance starts after 8 months tenure (1/4 month per year up to 10 yrs, then 1/3 month).",
+      "typicalOnboardingDays": "7–10 business days",
+      "eorComplexity": "High",
+      "sourceNotes": "URSSAF Barèmes Cotisations 2026 & AGIRC-ARRCO Plafond de la Sécurité Sociale (PASS)."
+    },
+    {
+      "slug": "spain",
+      "name": "Spain",
+      "iso2": "ES",
+      "region": "Europe",
+      "currencyCode": "EUR",
+      "currencySymbol": "€",
+      "usdToLocalRate": 0.925,
+      "defaultSalaryUsd": 72000,
+      "employerContributions": [
+        {
+          "name": "Common Contingencies (Contingencias Comunes)",
+          "category": "pension",
+          "ratePct": 23.6,
+          "annualCapLocal": 58914,
+          "appliesToBonus": true,
+          "note": "23.60% up to max contribution base (~€4,909.50/mo = €58,914/yr est. 2026)."
+        },
+        {
+          "name": "Unemployment, FOGASA & Training",
+          "category": "unemployment",
+          "ratePct": 6.3,
+          "annualCapLocal": 58914,
+          "appliesToBonus": true,
+          "note": "5.50% permanent unemployment + 0.20% FOGASA wage guarantee + 0.60% vocational training."
+        },
+        {
+          "name": "MEI Intergenerational Equity & AT/EP",
+          "category": "workers_comp",
+          "ratePct": 2.25,
+          "annualCapLocal": 58914,
+          "appliesToBonus": true,
+          "note": "~0.75% MEI employer share (2026 step-up) + ~1.50% office/tech occupational risk rate."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 14,
+        "bonusLabel": "14 payments (usually prorated into 12)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "Spanish law mandates 2 extraordinary payments (July & Dec), typically baked into the agreed annual gross (annual/14 or annual/12)."
+      },
+      "statutoryLeaveDays": 22,
+      "publicHolidays": 14,
+      "severanceAndNotice": "15 days statutory notice (1–2 months contractual for senior roles). Objective dismissal 20 days/yr (max 12 mo); unfair dismissal 33 days/yr (max 24 mo).",
+      "typicalOnboardingDays": "5–10 business days",
+      "eorComplexity": "Moderate",
+      "sourceNotes": "Seguridad Social España Bases y Tipos de Cotización 2026 & PwC Spain Tax Summary."
+    },
+    {
+      "slug": "netherlands",
+      "name": "Netherlands",
+      "iso2": "NL",
+      "region": "Europe",
+      "currencyCode": "EUR",
+      "currencySymbol": "€",
+      "usdToLocalRate": 0.925,
+      "defaultSalaryUsd": 92000,
+      "employerContributions": [
+        {
+          "name": "Employer Health Insurance Act (ZVW)",
+          "category": "health",
+          "ratePct": 6.51,
+          "annualCapLocal": 79409,
+          "appliesToBonus": true,
+          "note": "6.51% up to max contribution income (~€79,409 est. 2026)."
+        },
+        {
+          "name": "Disability Insurance Fund (AOF High)",
+          "category": "social",
+          "ratePct": 7.64,
+          "annualCapLocal": 79409,
+          "appliesToBonus": true,
+          "note": "7.64% high AOF rate (small-employer discount ~6.28% rarely applies to large EOR payrolls)."
+        },
+        {
+          "name": "Unemployment (AWf) & Whk Sector Levy",
+          "category": "unemployment",
+          "ratePct": 3.94,
+          "annualCapLocal": 79409,
+          "appliesToBonus": true,
+          "note": "2.74% permanent contract WW rate + ~1.20% differentiated Whk/WGA allocation."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": true,
+        "monthsTotal": 12.96,
+        "bonusLabel": "8% Vakantiegeld (Holiday Allowance)",
+        "bonusPctOfAnnualBase": 8,
+        "notes": "Statutory 8% holiday allowance paid annually in May or monthly; always clarify if quoted annual salary includes Vakantiegeld."
+      },
+      "statutoryLeaveDays": 20,
+      "publicHolidays": 10,
+      "severanceAndNotice": "Notice 1–4 months by tenure. Dismissal requires UWV or cantonal court approval; statutory Transition Payment (Transitievergoeding) = 1/3 monthly salary per year of service.",
+      "typicalOnboardingDays": "5–7 business days",
+      "eorComplexity": "Moderate",
+      "sourceNotes": "Belastingdienst Premies Werknemersverzekeringen 2026 & Rijksoverheid Vakantiegeld Act."
+    },
+    {
+      "slug": "poland",
+      "name": "Poland",
+      "iso2": "PL",
+      "region": "Europe",
+      "currencyCode": "PLN",
+      "currencySymbol": "zł",
+      "usdToLocalRate": 3.95,
+      "defaultSalaryUsd": 68000,
+      "employerContributions": [
+        {
+          "name": "ZUS Pension Insurance (Emerytalne)",
+          "category": "pension",
+          "ratePct": 9.76,
+          "annualCapLocal": 282600,
+          "appliesToBonus": true,
+          "note": "9.76% up to 30× projected avg monthly wage (~PLN 282,600/yr)."
+        },
+        {
+          "name": "ZUS Disability Insurance (Rentowe)",
+          "category": "social",
+          "ratePct": 6.5,
+          "annualCapLocal": 282600,
+          "appliesToBonus": true,
+          "note": "6.50% up to the same 30× ZUS annual cap."
+        },
+        {
+          "name": "ZUS Work Accident (Wypadkowe)",
+          "category": "workers_comp",
+          "ratePct": 1.67,
+          "appliesToBonus": true,
+          "note": "1.67% standard rate uncapped (varies 0.67%–3.33% by PKD code)."
+        },
+        {
+          "name": "Labor Fund (FP) & FGŚP",
+          "category": "unemployment",
+          "ratePct": 2.55,
+          "appliesToBonus": true,
+          "note": "2.45% Labor Fund + 0.10% Guaranteed Employee Benefits Fund, uncapped."
+        },
+        {
+          "name": "PPK Employee Capital Plan (Default Employer)",
+          "category": "pension",
+          "ratePct": 1.5,
+          "appliesToBonus": true,
+          "note": "Mandatory auto-enrolment 1.5% unless employee formally opts out."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "None (12 months)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "No mandatory 13th-month salary in private-sector Poland."
+      },
+      "statutoryLeaveDays": 20,
+      "publicHolidays": 13,
+      "severanceAndNotice": "20 days leave (<10 yrs total career/edu) or 26 days (>=10 yrs). Notice 2 weeks to 3 months based on tenure; severance 1–3 months on employer-side redundancies (>20 staff).",
+      "typicalOnboardingDays": "5–7 business days",
+      "eorComplexity": "Standard",
+      "sourceNotes": "ZUS Poland Contribution Base 2026 & Polish Labor Code (Kodeks pracy)."
+    },
+    {
+      "slug": "portugal",
+      "name": "Portugal",
+      "iso2": "PT",
+      "region": "Europe",
+      "currencyCode": "EUR",
+      "currencySymbol": "€",
+      "usdToLocalRate": 0.925,
+      "defaultSalaryUsd": 62000,
+      "employerContributions": [
+        {
+          "name": "Taxa Social Única (TSU Employer)",
+          "category": "social",
+          "ratePct": 23.75,
+          "appliesToBonus": true,
+          "note": "23.75% uncapped across all 14 statutory salary payments."
+        },
+        {
+          "name": "Work Accident Insurance (Seguro Acidentes)",
+          "category": "workers_comp",
+          "ratePct": 1,
+          "appliesToBonus": true,
+          "note": "Mandatory private insurer policy (~0.8%–1.2% for office/remote roles)."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": true,
+        "monthsTotal": 14,
+        "bonusLabel": "13th Christmas + 14th Holiday Subsidy",
+        "bonusPctOfAnnualBase": 16.67,
+        "notes": "Portuguese law mandates 14 monthly salaries per year (two extra months paid in June/Nov or prorated). Toggle off if your quoted USD salary already represents total 14-month annual package."
+      },
+      "statutoryLeaveDays": 22,
+      "publicHolidays": 13,
+      "severanceAndNotice": "At-will dismissal does not exist; 15–75 days notice. Objective termination compensation = 14–24 days of base pay per year of service depending on hire date.",
+      "typicalOnboardingDays": "5–7 business days",
+      "eorComplexity": "Moderate",
+      "sourceNotes": "Segurança Social Portugal TSU 2026 & Código do Trabalho (13º e 14º mês)."
+    },
+    {
+      "slug": "ireland",
+      "name": "Ireland",
+      "iso2": "IE",
+      "region": "Europe",
+      "currencyCode": "EUR",
+      "currencySymbol": "€",
+      "usdToLocalRate": 0.925,
+      "defaultSalaryUsd": 95000,
+      "employerContributions": [
+        {
+          "name": "Employer PRSI (Class A Higher Rate)",
+          "category": "social",
+          "ratePct": 11.25,
+          "appliesToBonus": true,
+          "note": "11.25% uncapped for weekly earnings above €552/wk (reflecting 2025/2026 statutory PRSI step-ups)."
+        },
+        {
+          "name": "MyFutureFund Auto-Enrolment Pension (2026+)",
+          "category": "pension",
+          "ratePct": 1.5,
+          "annualCapLocal": 80000,
+          "appliesToBonus": true,
+          "note": "Ireland's auto-enrolment scheme phases in at 1.5% employer contribution (capped at €80,000 earnings)."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "None (12 months)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "No statutory 13th-month bonus in Ireland."
+      },
+      "statutoryLeaveDays": 20,
+      "publicHolidays": 10,
+      "severanceAndNotice": "Statutory notice 1–8 weeks by tenure; contractual 1–3 months typical. Statutory redundancy = 2 weeks per year (capped at €600/wk) + 1 bonus week after 2 years.",
+      "typicalOnboardingDays": "3–5 business days",
+      "eorComplexity": "Standard",
+      "sourceNotes": "Revenue Ireland PRSI Rates 2026 & Dept. of Social Protection Auto-Enrolment Schedule."
+    },
+    {
+      "slug": "italy",
+      "name": "Italy",
+      "iso2": "IT",
+      "region": "Europe",
+      "currencyCode": "EUR",
+      "currencySymbol": "€",
+      "usdToLocalRate": 0.925,
+      "defaultSalaryUsd": 70000,
+      "employerContributions": [
+        {
+          "name": "INPS Pension Fund (IVS Employer)",
+          "category": "pension",
+          "ratePct": 23.81,
+          "annualCapLocal": 120607,
+          "appliesToBonus": true,
+          "note": "23.81% employer pension share capped at ~€120,607/yr for workers enrolled post-1996."
+        },
+        {
+          "name": "INPS Minor Social Funds (NASpI/Sick/Family)",
+          "category": "unemployment",
+          "ratePct": 5.1,
+          "appliesToBonus": true,
+          "note": "~5.10% combined unemployment, sickness, maternity, and guarantee levies (sector CCNL dependent)."
+        },
+        {
+          "name": "TFR Mandatory Severance Accrual (1/13.5)",
+          "category": "social",
+          "ratePct": 6.91,
+          "appliesToBonus": true,
+          "note": "Mandatory Trattamento di Fine Rapporto deferred pay accrual (~7.41% gross minus 0.5% INPS offset)."
+        },
+        {
+          "name": "INAIL Occupational Accident Insurance",
+          "category": "workers_comp",
+          "ratePct": 0.7,
+          "appliesToBonus": true,
+          "note": "Low-risk clerical/tech INAIL premium (~0.4%–1.0%)."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": true,
+        "monthsTotal": 13,
+        "bonusLabel": "Tredicesima (13th Month Salary)",
+        "bonusPctOfAnnualBase": 8.33,
+        "notes": "13th month is mandatory by law (and 14th Quattordicesima applies under Commerce/Tertiary CCNLs). Toggle off if quoted annual RAL already includes 13/14 months."
+      },
+      "statutoryLeaveDays": 20,
+      "publicHolidays": 12,
+      "severanceAndNotice": "Notice & leave follow the applied CCNL collective agreement (typically 26–32 days leave+ROL). TFR accrued every month is paid out upon any termination.",
+      "typicalOnboardingDays": "7–12 business days",
+      "eorComplexity": "High",
+      "sourceNotes": "INPS Aliquote Contributive 2026 & Italian Civil Code Art. 2120 (TFR)."
+    },
+    {
+      "slug": "sweden",
+      "name": "Sweden",
+      "iso2": "SE",
+      "region": "Europe",
+      "currencyCode": "SEK",
+      "currencySymbol": "kr",
+      "usdToLocalRate": 10.45,
+      "defaultSalaryUsd": 84000,
+      "employerContributions": [
+        {
+          "name": "Old-Age Pension Fee (Ålderspensionsavgift)",
+          "category": "pension",
+          "ratePct": 10.21,
+          "appliesToBonus": true,
+          "note": "10.21% uncapped statutory pension portion of Arbetsgivaravgifter."
+        },
+        {
+          "name": "General Payroll Fee (Allmän löneavgift)",
+          "category": "social",
+          "ratePct": 11.62,
+          "appliesToBonus": true,
+          "note": "11.62% uncapped general employer payroll tax."
+        },
+        {
+          "name": "Health & Parental Insurance",
+          "category": "health",
+          "ratePct": 6.15,
+          "appliesToBonus": true,
+          "note": "3.55% sickness insurance + 2.60% parental insurance, uncapped."
+        },
+        {
+          "name": "Labor Market, Survivors & Work Injury",
+          "category": "unemployment",
+          "ratePct": 3.44,
+          "appliesToBonus": true,
+          "note": "2.64% labor market fee + 0.60% survivors + 0.20% work injury (total statutory = 31.42%)."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "0.8% Vacation Supplement (~4.6%/day)",
+        "bonusPctOfAnnualBase": 0.8,
+        "notes": "No 13th month, though Sweden's Semesterlag mandates a small 0.43%–0.8% vacation pay supplement per paid leave day."
+      },
+      "statutoryLeaveDays": 25,
+      "publicHolidays": 13,
+      "severanceAndNotice": "LAS notice 1–6 months based on age/tenure; termination requires objective grounds (sakliga skäl). No statutory severance outside collective agreements.",
+      "typicalOnboardingDays": "5–7 business days",
+      "eorComplexity": "Moderate",
+      "sourceNotes": "Skatteverket Arbetsgivaravgifter 2026 & Semesterlagen (Annual Leave Act)."
+    },
+    {
+      "slug": "switzerland",
+      "name": "Switzerland",
+      "iso2": "CH",
+      "region": "Europe",
+      "currencyCode": "CHF",
+      "currencySymbol": "CHF ",
+      "usdToLocalRate": 0.88,
+      "defaultSalaryUsd": 135000,
+      "employerContributions": [
+        {
+          "name": "AHV / IV / EO Pillar 1 Social Security",
+          "category": "pension",
+          "ratePct": 5.3,
+          "appliesToBonus": true,
+          "note": "5.30% uncapped employer share (4.35% AHV + 0.70% IV + 0.25% EO)."
+        },
+        {
+          "name": "ALV Unemployment Insurance",
+          "category": "unemployment",
+          "ratePct": 1.1,
+          "annualCapLocal": 148200,
+          "appliesToBonus": true,
+          "note": "1.10% employer share up to CHF 148,200/yr; 0% above ceiling since 2023 reform."
+        },
+        {
+          "name": "BVG / LPP Pillar 2 Occupational Pension (Est.)",
+          "category": "pension",
+          "ratePct": 6.5,
+          "thresholdLocal": 26460,
+          "annualCapLocal": 90720,
+          "appliesToBonus": false,
+          "note": "Age-tiered 7%–18% split min 50/50 on coordinated salary (~CHF 26,460–90,720; super-mandatory plans cover full pay)."
+        },
+        {
+          "name": "Family Compensation Fund (FAK) & UVG Accident",
+          "category": "workers_comp",
+          "ratePct": 2.3,
+          "annualCapLocal": 148200,
+          "appliesToBonus": true,
+          "note": "~1.6% avg cantonal FAK (uncapped) + ~0.7% occupational accident/KTG sick-pay insurance."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "13th month customary (contractual)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "13th month salary is not required by Swiss statutory law, though very common in traditional contracts (usually built into total annual CHF gross)."
+      },
+      "statutoryLeaveDays": 20,
+      "publicHolidays": 9,
+      "severanceAndNotice": "Flexible Code of Obligations: 1–3 months notice after probation; no statutory severance for normal terminations under age 50 / 20 yrs service.",
+      "typicalOnboardingDays": "5–10 business days",
+      "eorComplexity": "High",
+      "sourceNotes": "Swiss Federal Social Insurance Office (FSIO) 2026 AHV/ALV/BVG Thresholds."
+    },
+    {
+      "slug": "romania",
+      "name": "Romania",
+      "iso2": "RO",
+      "region": "Europe",
+      "currencyCode": "RON",
+      "currencySymbol": "lei ",
+      "usdToLocalRate": 4.58,
+      "defaultSalaryUsd": 56000,
+      "employerContributions": [
+        {
+          "name": "Work Insurance Contribution (CAM)",
+          "category": "social",
+          "ratePct": 2.25,
+          "appliesToBonus": true,
+          "note": "2.25% uncapped employer payroll contribution (pension 25% & health 10% are withheld from employee gross)."
+        },
+        {
+          "name": "Occupational Medicine & Safety Reserve",
+          "category": "workers_comp",
+          "ratePct": 0.25,
+          "appliesToBonus": false,
+          "note": "Indicative annual occupational health check & disability fund quota allocation."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "None (12 months)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "No mandatory 13th-month salary in Romania; meal vouchers are an optional tax-favored perk."
+      },
+      "statutoryLeaveDays": 20,
+      "publicHolidays": 17,
+      "severanceAndNotice": "Statutory notice min 20 working days (45 for management). Individual redundancy requires role elimination; no statutory severance unless stipulated in CBA.",
+      "typicalOnboardingDays": "3–5 business days",
+      "eorComplexity": "Standard",
+      "sourceNotes": "ANAF Romania Fiscal Code (Codul Fiscal) 2026 CAM Rate."
+    },
+    {
+      "slug": "czechia",
+      "name": "Czechia",
+      "iso2": "CZ",
+      "region": "Europe",
+      "currencyCode": "CZK",
+      "currencySymbol": "Kč ",
+      "usdToLocalRate": 23.2,
+      "defaultSalaryUsd": 65000,
+      "employerContributions": [
+        {
+          "name": "Social Security (Pension, Sickness, Employment)",
+          "category": "pension",
+          "ratePct": 24.8,
+          "annualCapLocal": 2350000,
+          "appliesToBonus": true,
+          "note": "24.80% up to 48× average national wage (~CZK 2.35M est. 2026)."
+        },
+        {
+          "name": "Public Health Insurance (VZP / ZP)",
+          "category": "health",
+          "ratePct": 9,
+          "appliesToBonus": true,
+          "note": "9.00% uncapped employer health contribution."
+        },
+        {
+          "name": "Statutory Employer Liability Insurance",
+          "category": "workers_comp",
+          "ratePct": 0.42,
+          "appliesToBonus": true,
+          "note": "Mandatory statutory workplace injury coverage (~0.28%–0.56% for office staff)."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "None (12 months)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "No mandatory 13th-month salary under the Czech Labor Code."
+      },
+      "statutoryLeaveDays": 20,
+      "publicHolidays": 13,
+      "severanceAndNotice": "2-month standard notice period; statutory redundancy severance is 1–3 months pay depending on tenure (<1 yr: 1 mo, 1–2 yrs: 2 mo, 2+ yrs: 3 mo).",
+      "typicalOnboardingDays": "5–7 business days",
+      "eorComplexity": "Moderate",
+      "sourceNotes": "Czech Social Security Administration (ČSSZ) & PwC Czech Republic 2026 Tax Summary."
+    },
+    {
+      "slug": "ukraine",
+      "name": "Ukraine",
+      "iso2": "UA",
+      "region": "Europe",
+      "currencyCode": "UAH",
+      "currencySymbol": "₴",
+      "usdToLocalRate": 41.5,
+      "defaultSalaryUsd": 48000,
+      "employerContributions": [
+        {
+          "name": "Unified Social Contribution (ESV)",
+          "category": "social",
+          "ratePct": 22,
+          "annualCapLocal": 1920000,
+          "appliesToBonus": true,
+          "note": "22.0% employer contribution capped at 20× minimum monthly wage (~UAH 160k/mo = UAH 1.92M/yr)."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "None (12 months)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "No statutory 13th-month salary in Ukraine."
+      },
+      "statutoryLeaveDays": 24,
+      "publicHolidays": 11,
+      "severanceAndNotice": "2 months notice for redundancy with 1 month statutory severance; mutual agreement terminations are common and flexible.",
+      "typicalOnboardingDays": "5–10 business days",
+      "eorComplexity": "Moderate",
+      "sourceNotes": "State Tax Service of Ukraine (STS) Unified Social Contribution (ESV) 2026."
+    },
+    {
+      "slug": "greece",
+      "name": "Greece",
+      "iso2": "GR",
+      "region": "Europe",
+      "currencyCode": "EUR",
+      "currencySymbol": "€",
+      "usdToLocalRate": 0.925,
+      "defaultSalaryUsd": 54000,
+      "employerContributions": [
+        {
+          "name": "e-EFKA Unified Employer Social Security",
+          "category": "social",
+          "ratePct": 21.79,
+          "annualCapLocal": 106008,
+          "appliesToBonus": true,
+          "note": "21.79% employer e-EFKA rate (2025/2026 reduction) capped at ~€7,572/mo × 14 payments = €106,008/yr."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": true,
+        "monthsTotal": 14,
+        "bonusLabel": "Christmas (1m) + Easter (0.5m) + Summer (0.5m)",
+        "bonusPctOfAnnualBase": 16.67,
+        "notes": "Private-sector employees receive 14 monthly salaries per year by law (two extra months spread across Easter, Summer, and Christmas)."
+      },
+      "statutoryLeaveDays": 20,
+      "publicHolidays": 12,
+      "severanceAndNotice": "1–4 months notice cuts statutory severance in half; without notice, severance runs 2–12 months pay after 1 year of service.",
+      "typicalOnboardingDays": "5–10 business days",
+      "eorComplexity": "Moderate",
+      "sourceNotes": "e-EFKA Greece Contribution Schedule 2026 & Greek Labor Law 4808/2021."
+    },
+    {
+      "slug": "estonia",
+      "name": "Estonia",
+      "iso2": "EE",
+      "region": "Europe",
+      "currencyCode": "EUR",
+      "currencySymbol": "€",
+      "usdToLocalRate": 0.925,
+      "defaultSalaryUsd": 68000,
+      "employerContributions": [
+        {
+          "name": "Social Tax (Sotsiaalmaks — Pension & Health)",
+          "category": "social",
+          "ratePct": 33,
+          "appliesToBonus": true,
+          "note": "33.0% uncapped (20% pension insurance + 13% health insurance)."
+        },
+        {
+          "name": "Employer Unemployment Insurance (Töötuskindlustus)",
+          "category": "unemployment",
+          "ratePct": 0.8,
+          "appliesToBonus": true,
+          "note": "0.80% uncapped employer unemployment contribution."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "None (12 months)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "No mandatory 13th-month salary in Estonia."
+      },
+      "statutoryLeaveDays": 20,
+      "publicHolidays": 12,
+      "severanceAndNotice": "15–90 calendar days notice by tenure; redundancy severance is 1 month paid by employer (plus Unemployment Fund top-ups after 5+ yrs).",
+      "typicalOnboardingDays": "2–4 business days",
+      "eorComplexity": "Standard",
+      "sourceNotes": "Estonian Tax and Customs Board (EMTA) 2026 Payroll Tax Rates."
+    },
+    {
+      "slug": "canada",
+      "name": "Canada",
+      "iso2": "CA",
+      "region": "Americas",
+      "currencyCode": "CAD",
+      "currencySymbol": "C$",
+      "usdToLocalRate": 1.39,
+      "defaultSalaryUsd": 105000,
+      "employerContributions": [
+        {
+          "name": "Canada Pension Plan (CPP Tier 1)",
+          "category": "pension",
+          "ratePct": 5.95,
+          "thresholdLocal": 3500,
+          "annualCapLocal": 74600,
+          "appliesToBonus": true,
+          "note": "5.95% between C$3,500 basic exemption and C$74,600 2026 YMPE (2027: 5.75% up to C$76,700; QPP applies in Quebec)."
+        },
+        {
+          "name": "CPP2 Second Earnings Tier",
+          "category": "pension",
+          "ratePct": 4,
+          "thresholdLocal": 74600,
+          "annualCapLocal": 85000,
+          "appliesToBonus": true,
+          "note": "4.00% employer match on second pensionable ceiling band (2026: C$74,600–C$85,000; 2027: C$76,700–C$87,400)."
+        },
+        {
+          "name": "Employment Insurance (EI Employer 1.4×)",
+          "category": "unemployment",
+          "ratePct": 2.28,
+          "annualCapLocal": 68900,
+          "appliesToBonus": true,
+          "note": "1.4× employee rate (2.282% in 2026) capped at C$68,900 max insurable earnings (2027: C$70,800)."
+        },
+        {
+          "name": "Provincial Health Tax & WSIB/WCB Est.",
+          "category": "health",
+          "ratePct": 2.35,
+          "appliesToBonus": true,
+          "note": "Illustrative Ontario EHT (1.95% above C$1M EOR payroll) + WSIB/WCB workers' comp (~0.4%)."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "None (12 months)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "No statutory 13th-month salary in Canada; vacation pay (4%–6%) is normally included in paid time off."
+      },
+      "statutoryLeaveDays": 10,
+      "publicHolidays": 10,
+      "severanceAndNotice": "Common-law reasonable notice (often 3–6+ weeks per year of service) far exceeds provincial ESA minimums unless limited by an airtight termination clause.",
+      "typicalOnboardingDays": "3–5 business days",
+      "eorComplexity": "Standard",
+      "sourceNotes": "CRA CPP/EI 2026 Maximums & Ontario Employer Health Tax (EHT) Schedule."
+    },
+    {
+      "slug": "mexico",
+      "name": "Mexico",
+      "iso2": "MX",
+      "region": "Americas",
+      "currencyCode": "MXN",
+      "currencySymbol": "$",
+      "usdToLocalRate": 19.8,
+      "defaultSalaryUsd": 52000,
+      "employerContributions": [
+        {
+          "name": "IMSS Employer Social Security (Sickness/Disability/Guardería)",
+          "category": "health",
+          "ratePct": 14.5,
+          "annualCapLocal": 1040000,
+          "appliesToBonus": true,
+          "note": "Effective ~14.5% across UMA tiers up to 25× UMA (~MXN 1.04M/yr SBC cap)."
+        },
+        {
+          "name": "SAR Retirement & Cesantía/Vejez (2026 Step-Up)",
+          "category": "pension",
+          "ratePct": 9.5,
+          "annualCapLocal": 1040000,
+          "appliesToBonus": true,
+          "note": "2.0% SAR + ~7.5% Cesantía/Vejez employer rate under Mexico's 2023–2030 pension reform up to 25× UMA."
+        },
+        {
+          "name": "INFONAVIT National Housing Fund",
+          "category": "social",
+          "ratePct": 5,
+          "annualCapLocal": 1040000,
+          "appliesToBonus": true,
+          "note": "Mandatory 5.0% employer housing contribution up to 25× UMA cap."
+        },
+        {
+          "name": "State Payroll Tax (ISN — CDMX/Monterrey Avg)",
+          "category": "social",
+          "ratePct": 3,
+          "appliesToBonus": true,
+          "note": "2%–4% uncapped state payroll tax depending on state (CDMX is 3.0%–4.0%)."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": true,
+        "monthsTotal": 12.6,
+        "bonusLabel": "Aguinaldo (15d min) + 25% Vacation Prima",
+        "bonusPctOfAnnualBase": 5,
+        "notes": "Statutory minimum 15 days Aguinaldo (+4.11%) plus 25% Prima Vacacional on 12+ vacation days (~0.89%–1.5%). Many tech firms pay 30 days Aguinaldo."
+      },
+      "statutoryLeaveDays": 12,
+      "publicHolidays": 8,
+      "severanceAndNotice": "Dismissal without statutory cause triggers 3 months constitutional indemnity + 20 days per year of service + seniority premium (12 days/yr capped at 2× min wage).",
+      "typicalOnboardingDays": "5–7 business days",
+      "eorComplexity": "High",
+      "sourceNotes": "IMSS Ley del Seguro Social 2026 Reforma Pensiones & Ley Federal del Trabajo (LFT)."
+    },
+    {
+      "slug": "brazil",
+      "name": "Brazil",
+      "iso2": "BR",
+      "region": "Americas",
+      "currencyCode": "BRL",
+      "currencySymbol": "R$",
+      "usdToLocalRate": 5.75,
+      "defaultSalaryUsd": 54000,
+      "employerContributions": [
+        {
+          "name": "INSS Employer Social Security (Patronal)",
+          "category": "pension",
+          "ratePct": 20,
+          "appliesToBonus": true,
+          "note": "20.0% uncapped employer INSS on all cash wages including 13th month."
+        },
+        {
+          "name": "FGTS Severance & Indemnity Fund",
+          "category": "social",
+          "ratePct": 8,
+          "appliesToBonus": true,
+          "note": "8.0% monthly deposit into employee's blocked FGTS account (+40% fine on balance if terminated without cause)."
+        },
+        {
+          "name": "RAT/FAP Occupational Risk & Sistema S (Terceiros)",
+          "category": "workers_comp",
+          "ratePct": 7.8,
+          "appliesToBonus": true,
+          "note": "~2.0% RAT/FAP accident levy + 5.8% Sistema S / Salário Educação uncapped."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": true,
+        "monthsTotal": 13.33,
+        "bonusLabel": "13th Month (13º Salário) + 1/3 Vacation Bonus",
+        "bonusPctOfAnnualBase": 11.11,
+        "notes": "CLT mandates a 13th-month salary (+8.33%) plus an extra 1/3 monthly salary bonus on annual 30-day vacation (+2.78%), both taxed for INSS/FGTS."
+      },
+      "statutoryLeaveDays": 30,
+      "publicHolidays": 12,
+      "severanceAndNotice": "30 days notice (+3 days/yr up to 90 days) plus 40% penalty on accumulated FGTS balance upon dismissal without cause.",
+      "typicalOnboardingDays": "7–10 business days",
+      "eorComplexity": "High",
+      "sourceNotes": "Receita Federal INSS/Terceiros & Consolidação das Leis do Trabalho (CLT) Brazil."
+    },
+    {
+      "slug": "colombia",
+      "name": "Colombia",
+      "iso2": "CO",
+      "region": "Americas",
+      "currencyCode": "COP",
+      "currencySymbol": "COP ",
+      "usdToLocalRate": 4250,
+      "defaultSalaryUsd": 46000,
+      "employerContributions": [
+        {
+          "name": "Pension Fund (AFP / Colpensiones)",
+          "category": "pension",
+          "ratePct": 12,
+          "annualCapLocal": 427050000,
+          "appliesToBonus": false,
+          "note": "12.0% employer share up to 25× SMLMV cap."
+        },
+        {
+          "name": "Health Insurance (EPS — Above 10 SMLMV)",
+          "category": "health",
+          "ratePct": 8.5,
+          "thresholdLocal": 170820000,
+          "annualCapLocal": 427050000,
+          "appliesToBonus": false,
+          "note": "8.5% applies when salary exceeds 10× SMLMV (exempt below 10 SMLMV under Art. 114-1 E.T.)."
+        },
+        {
+          "name": "Parafiscales (Caja 4% + ICBF/SENA 5% >10 SMLMV)",
+          "category": "social",
+          "ratePct": 9,
+          "thresholdLocal": 170820000,
+          "appliesToBonus": false,
+          "note": "4.0% Caja de Compensación always applies; 3% ICBF + 2% SENA apply above 10 SMLMV."
+        },
+        {
+          "name": "Caja Base (<10 SMLMV) & ARL Risk I",
+          "category": "workers_comp",
+          "ratePct": 0.52,
+          "annualCapLocal": 427050000,
+          "appliesToBonus": false,
+          "note": "0.522% Level I office/remote occupational risk insurance."
+        },
+        {
+          "name": "Cesantías Severance Deposit + 12% Interest",
+          "category": "social",
+          "ratePct": 9.33,
+          "appliesToBonus": false,
+          "note": "8.33% annual Cesantías fund deposit + 1.00% statutory 12% interest on Cesantías."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": true,
+        "monthsTotal": 13,
+        "bonusLabel": "Prima de Servicios (13th Month)",
+        "bonusPctOfAnnualBase": 8.33,
+        "notes": "Paid in two half-month installments in June and December (8.33% of base annual pay)."
+      },
+      "statutoryLeaveDays": 15,
+      "publicHolidays": 18,
+      "severanceAndNotice": "Indefinite contracts require no advance notice; unilateral dismissal without just cause costs 30 days pay for yr 1 + 20 days per additional year (below 10 SMLMV; 20+15 above).",
+      "typicalOnboardingDays": "5–7 business days",
+      "eorComplexity": "Moderate",
+      "sourceNotes": "Ministerio del Trabajo Colombia & Estatuto Tributario Art. 114-1 (2026 SMLMV)."
+    },
+    {
+      "slug": "argentina",
+      "name": "Argentina",
+      "iso2": "AR",
+      "region": "Americas",
+      "currencyCode": "ARS",
+      "currencySymbol": "ARS ",
+      "usdToLocalRate": 1080,
+      "defaultSalaryUsd": 44000,
+      "employerContributions": [
+        {
+          "name": "SIPA, PAMI, Family & Employment (Contribuciones)",
+          "category": "pension",
+          "ratePct": 20.4,
+          "appliesToBonus": true,
+          "note": "18.0%–20.4% services/SMEs (up to 26.4% for large commercial firms) uncapped."
+        },
+        {
+          "name": "Obra Social Health Fund",
+          "category": "health",
+          "ratePct": 6,
+          "appliesToBonus": true,
+          "note": "6.0% uncapped employer health insurance contribution."
+        },
+        {
+          "name": "ART Occupational Risk Insurance",
+          "category": "workers_comp",
+          "ratePct": 2.2,
+          "appliesToBonus": true,
+          "note": "Mandatory ART workplace risk + life insurance (~1.5%–3.0%)."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": true,
+        "monthsTotal": 13,
+        "bonusLabel": "SAC / Aguinaldo (13th Month)",
+        "bonusPctOfAnnualBase": 8.33,
+        "notes": "Sueldo Anual Complementario (SAC) equals 50% of highest monthly wage in June and 50% in December."
+      },
+      "statutoryLeaveDays": 14,
+      "publicHolidays": 19,
+      "severanceAndNotice": "1–2 months notice; dismissal without cause mandates 1 month of highest monthly salary per year of service (Art. 245 LCT).",
+      "typicalOnboardingDays": "5–10 business days",
+      "eorComplexity": "High",
+      "sourceNotes": "ARCA (formerly AFIP) Contribuciones Patronales & Ley de Contrato de Trabajo Argentina."
+    },
+    {
+      "slug": "chile",
+      "name": "Chile",
+      "iso2": "CL",
+      "region": "Americas",
+      "currencyCode": "CLP",
+      "currencySymbol": "CLP ",
+      "usdToLocalRate": 950,
+      "defaultSalaryUsd": 52000,
+      "employerContributions": [
+        {
+          "name": "AFC Unemployment Insurance (Indefinite)",
+          "category": "unemployment",
+          "ratePct": 2.4,
+          "annualCapLocal": 58500000,
+          "appliesToBonus": true,
+          "note": "2.4% employer rate on indefinite contracts capped at 126.6 UF (~CLP 4.88M/mo)."
+        },
+        {
+          "name": "SIS Disability & Survivors Insurance",
+          "category": "social",
+          "ratePct": 1.49,
+          "annualCapLocal": 40500000,
+          "appliesToBonus": true,
+          "note": "~1.49% employer SIS rate capped at 87.8 UF (~CLP 3.38M/mo)."
+        },
+        {
+          "name": "Work Accident Mutual (Ley 16.744)",
+          "category": "workers_comp",
+          "ratePct": 0.93,
+          "annualCapLocal": 40500000,
+          "appliesToBonus": true,
+          "note": "0.93% basic occupational accident rate capped at 87.8 UF."
+        },
+        {
+          "name": "Employer Pension Contribution (2026 Reform Grad.)",
+          "category": "pension",
+          "ratePct": 1.5,
+          "annualCapLocal": 40500000,
+          "appliesToBonus": true,
+          "note": "Phased-in employer pension contribution under Chile's 2025/2026 pension reform up to UF cap."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": true,
+        "monthsTotal": 12.2,
+        "bonusLabel": "Gratificación Legal (Capped at 4.75 IMM)",
+        "bonusPctOfAnnualBase": 4.5,
+        "notes": "Statutory profit-sharing (25% of annual pay) is legally capped at 4.75 monthly minimum wages (~CLP 2.4M/yr total cap), making it a flat ~4%–5% on mid-senior salaries."
+      },
+      "statutoryLeaveDays": 15,
+      "publicHolidays": 15,
+      "severanceAndNotice": "30 days notice; termination for company needs costs 1 month salary per year of service (capped at 11 months and 90 UF monthly wage cap).",
+      "typicalOnboardingDays": "5–7 business days",
+      "eorComplexity": "Moderate",
+      "sourceNotes": "Previred Chile Topes Imponibles 2026 & Dirección del Trabajo (Código del Trabajo)."
+    },
+    {
+      "slug": "costa-rica",
+      "name": "Costa Rica",
+      "iso2": "CR",
+      "region": "Americas",
+      "currencyCode": "CRC",
+      "currencySymbol": "₡",
+      "usdToLocalRate": 510,
+      "defaultSalaryUsd": 54000,
+      "employerContributions": [
+        {
+          "name": "CCSS Social Security (SEM Health + IVM Pension)",
+          "category": "health",
+          "ratePct": 14.67,
+          "appliesToBonus": false,
+          "note": "9.25% SEM health + 5.42% IVM pension, uncapped (exempt from Aguinaldo)."
+        },
+        {
+          "name": "Other Institutions (FODESAF, INA, IMAS, Banco Popular)",
+          "category": "social",
+          "ratePct": 12,
+          "appliesToBonus": false,
+          "note": "5.0% FODESAF + 1.5% INA + 0.5% IMAS + 0.25% BP + 4.75% LPT FCL/OPC severance/pension funds."
+        },
+        {
+          "name": "INS Mandatory Occupational Risk Insurance",
+          "category": "workers_comp",
+          "ratePct": 1.5,
+          "appliesToBonus": false,
+          "note": "Statutory INS Riesgos del Trabajo (~1.0%–2.0% for office/remote roles)."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": true,
+        "monthsTotal": 13,
+        "bonusLabel": "Aguinaldo (13th Month)",
+        "bonusPctOfAnnualBase": 8.33,
+        "notes": "13th-month salary equal to 1/12 of total wages earned Dec–Nov; exempt from CCSS social security taxes!"
+      },
+      "statutoryLeaveDays": 14,
+      "publicHolidays": 12,
+      "severanceAndNotice": "Notice 1 week to 1 month; Cesantía severance ~19.5–22 days per year of service (max 8 years) if dismissed without just cause.",
+      "typicalOnboardingDays": "5–7 business days",
+      "eorComplexity": "Moderate",
+      "sourceNotes": "CCSS Costa Rica Cargas Sociales Patronales 2026 & Código de Trabajo."
+    },
+    {
+      "slug": "united-states",
+      "name": "United States",
+      "iso2": "US",
+      "region": "Americas",
+      "currencyCode": "USD",
+      "currencySymbol": "$",
+      "usdToLocalRate": 1,
+      "defaultSalaryUsd": 130000,
+      "employerContributions": [
+        {
+          "name": "Social Security (OASDI)",
+          "category": "pension",
+          "ratePct": 6.2,
+          "annualCapLocal": 184500,
+          "appliesToBonus": true,
+          "note": "6.20% up to OASDI wage base ($184,500 in 2026; rising to $192,300 in 2027)."
+        },
+        {
+          "name": "Medicare (HI)",
+          "category": "health",
+          "ratePct": 1.45,
+          "appliesToBonus": true,
+          "note": "1.45% uncapped employer Medicare share."
+        },
+        {
+          "name": "FUTA Federal Unemployment",
+          "category": "unemployment",
+          "ratePct": 0.6,
+          "annualCapLocal": 7000,
+          "appliesToBonus": true,
+          "note": "0.60% (after 5.4% credit) on first $7,000/yr ($42 max/yr)."
+        },
+        {
+          "name": "SUTA State Unemployment (Multi-State Avg)",
+          "category": "unemployment",
+          "ratePct": 2.7,
+          "annualCapLocal": 14000,
+          "appliesToBonus": true,
+          "note": "State-specific wage base ($7k–$68k) and experience rate; ~$378/yr indicative baseline."
+        },
+        {
+          "name": "Workers' Compensation & State Paid Leave Est.",
+          "category": "workers_comp",
+          "ratePct": 0.75,
+          "appliesToBonus": true,
+          "note": "Office/clerical Workers' Comp (~0.4%) plus state PFL/SDI employer share where applicable (NY/CA/WA/MA)."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "None (12 months)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "No mandatory 13th-month salary, vacation leave, or severance in US federal law."
+      },
+      "statutoryLeaveDays": 0,
+      "publicHolidays": 11,
+      "severanceAndNotice": "At-will employment in 49 states (Montana exception after probation); no federal statutory notice or severance unless triggered by WARN Act or contract.",
+      "typicalOnboardingDays": "2–4 business days",
+      "eorComplexity": "Standard",
+      "sourceNotes": "IRS Publication 15 (Circular E), SSA Wage Base Projections 2026, & DOL FUTA/SUTA Schedules."
+    },
+    {
+      "slug": "india",
+      "name": "India",
+      "iso2": "IN",
+      "region": "APAC",
+      "currencyCode": "INR",
+      "currencySymbol": "₹",
+      "usdToLocalRate": 85.5,
+      "defaultSalaryUsd": 38000,
+      "employerContributions": [
+        {
+          "name": "EPF Provident Fund (12% on Basic = ~50% Gross)",
+          "category": "pension",
+          "ratePct": 6,
+          "appliesToBonus": false,
+          "note": "12% employer EPF applies to Basic Wage (~50% of CTC under New Labor Codes), modeled as 6.0% effective on full gross (min statutory ₹15k/mo ceiling option exists)."
+        },
+        {
+          "name": "EDLI & EPF Admin Charges (1.0% on Basic)",
+          "category": "social",
+          "ratePct": 0.5,
+          "appliesToBonus": false,
+          "note": "0.5% EDLI + 0.5% EPF administrative charges on Basic Wage."
+        },
+        {
+          "name": "Statutory Gratuity Accrual (4.81% on Basic)",
+          "category": "social",
+          "ratePct": 2.41,
+          "appliesToBonus": false,
+          "note": "15/26 days per year on Basic Wage (~50% CTC) vested after 5 years (1 yr for fixed-term under Labor Codes)."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "Statutory Bonus only below ₹21k/mo",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "Payment of Bonus Act (8.33%) applies only to employees earning <=₹21,000/month (~$245/mo), so remote professional salaries are exempt."
+      },
+      "statutoryLeaveDays": 15,
+      "publicHolidays": 14,
+      "severanceAndNotice": "Standard contractual notice 30–60 days. Retrenchment compensation = 15 days average pay per year of service for covered workmen; Gratuity paid after 5 years.",
+      "typicalOnboardingDays": "3–5 business days",
+      "eorComplexity": "Moderate",
+      "sourceNotes": "EPFO India Contribution Schedule, Code on Wages (50% Basic Floor), & Payment of Gratuity Act."
+    },
+    {
+      "slug": "philippines",
+      "name": "Philippines",
+      "iso2": "PH",
+      "region": "APAC",
+      "currencyCode": "PHP",
+      "currencySymbol": "₱",
+      "usdToLocalRate": 57.5,
+      "defaultSalaryUsd": 26000,
+      "employerContributions": [
+        {
+          "name": "SSS Social Security + EC (2025/2026 15% Tier)",
+          "category": "pension",
+          "ratePct": 10,
+          "annualCapLocal": 420000,
+          "appliesToBonus": false,
+          "note": "10.0% employer SSS share (incl. WISP/EC) capped at ₱35,000 Monthly Salary Credit (₱420,000/yr)."
+        },
+        {
+          "name": "PhilHealth National Health Insurance",
+          "category": "health",
+          "ratePct": 2.5,
+          "annualCapLocal": 1200000,
+          "appliesToBonus": false,
+          "note": "2.5% employer share (5.0% split 50/50) capped at ₱100,000/month income ceiling."
+        },
+        {
+          "name": "Pag-IBIG Fund (HDMF)",
+          "category": "social",
+          "ratePct": 2,
+          "annualCapLocal": 120000,
+          "appliesToBonus": false,
+          "note": "2.0% capped at ₱10,000/mo compensation base (₱200/mo employer max = ₱2,400/yr)."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": true,
+        "monthsTotal": 13,
+        "bonusLabel": "13th-Month Pay (PD 851)",
+        "bonusPctOfAnnualBase": 8.33,
+        "notes": "Presidential Decree No. 851 mandates 1/12th of basic annual salary paid by Dec 24; exempt from SSS/PhilHealth/Pag-IBIG."
+      },
+      "statutoryLeaveDays": 5,
+      "publicHolidays": 18,
+      "severanceAndNotice": "30 days notice for authorized causes; separation pay is 0.5–1 month per year of service depending on redundancy vs. retrenchment.",
+      "typicalOnboardingDays": "3–5 business days",
+      "eorComplexity": "Standard",
+      "sourceNotes": "SSS Philippines 2025–2026 Contribution Table, PhilHealth Circular, & DOLE PD 851."
+    },
+    {
+      "slug": "singapore",
+      "name": "Singapore",
+      "iso2": "SG",
+      "region": "APAC",
+      "currencyCode": "SGD",
+      "currencySymbol": "S$",
+      "usdToLocalRate": 1.33,
+      "defaultSalaryUsd": 110000,
+      "employerContributions": [
+        {
+          "name": "CPF Employer Contribution (Citizens/PR <=55)",
+          "category": "pension",
+          "ratePct": 17,
+          "annualCapLocal": 96000,
+          "appliesToBonus": true,
+          "note": "17.0% for Singapore Citizens/PRs aged <=55, capped at S$8,000/mo OW ceiling (S$96,000/yr from Jan 2026); 0% for Employment Pass expats."
+        },
+        {
+          "name": "Skills Development Levy (SDL)",
+          "category": "social",
+          "ratePct": 0.25,
+          "annualCapLocal": 54000,
+          "appliesToBonus": true,
+          "note": "0.25% capped at S$4,500/mo (S$11.25/mo max = S$135/yr) for all employees."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "AWS (13th month) is customary, not statutory",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "Annual Wage Supplement (13th month) is common in traditional corporates, but not required by Singapore's Employment Act."
+      },
+      "statutoryLeaveDays": 7,
+      "publicHolidays": 11,
+      "severanceAndNotice": "1 day to 4 weeks statutory notice (1–3 months contractual). No statutory retrenchment benefit mandated below 2 years (market standard 2 weeks–1 month per year).",
+      "typicalOnboardingDays": "2–4 business days (Citizen/PR); 3–6 wks (EP)",
+      "eorComplexity": "Standard",
+      "sourceNotes": "CPF Board 2026 Ordinary Wage Ceiling (S$8,000/mo) & Ministry of Manpower (MOM)."
+    },
+    {
+      "slug": "australia",
+      "name": "Australia",
+      "iso2": "AU",
+      "region": "APAC",
+      "currencyCode": "AUD",
+      "currencySymbol": "A$",
+      "usdToLocalRate": 1.52,
+      "defaultSalaryUsd": 105000,
+      "employerContributions": [
+        {
+          "name": "Superannuation Guarantee (SG 12.0%)",
+          "category": "pension",
+          "ratePct": 12,
+          "annualCapLocal": 270830,
+          "appliesToBonus": false,
+          "note": "12.0% statutory Superannuation Guarantee up to FY2026–27 ATO Maximum Super Contribution Base (A$270,830/yr)."
+        },
+        {
+          "name": "State Payroll Tax (NSW/VIC Avg via EOR)",
+          "category": "social",
+          "ratePct": 5.15,
+          "appliesToBonus": true,
+          "note": "4.85%–5.45% state payroll tax (EOR entities exceed state payroll thresholds, so EORs pass through ~5.15% avg)."
+        },
+        {
+          "name": "Workers' Compensation Insurance",
+          "category": "workers_comp",
+          "ratePct": 0.9,
+          "appliesToBonus": true,
+          "note": "State-based WorkCover / iCare insurance (~0.6%–1.2% for clerical/tech)."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "None (12 months; 17.5% leave loading Award-only)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "No mandatory 13th month; Modern Award employees may receive 17.5% annual leave loading."
+      },
+      "statutoryLeaveDays": 20,
+      "publicHolidays": 11,
+      "severanceAndNotice": "NES notice 1–5 weeks; redundancy pay 4–16 weeks for 1–10+ years of service (small-business exemption <15 staff does not apply to large EORs).",
+      "typicalOnboardingDays": "3–5 business days",
+      "eorComplexity": "Standard",
+      "sourceNotes": "ATO Superannuation Guarantee Rate 2025–2027 (12%), Revenue NSW/SRO Victoria Payroll Tax."
+    },
+    {
+      "slug": "japan",
+      "name": "Japan",
+      "iso2": "JP",
+      "region": "APAC",
+      "currencyCode": "JPY",
+      "currencySymbol": "¥",
+      "usdToLocalRate": 152,
+      "defaultSalaryUsd": 78000,
+      "employerContributions": [
+        {
+          "name": "Employees' Pension (Kosei Nenkin)",
+          "category": "pension",
+          "ratePct": 9.15,
+          "annualCapLocal": 7800000,
+          "appliesToBonus": true,
+          "note": "9.15% employer half capped at ¥650,000/mo standard monthly remuneration (¥7.8M/yr)."
+        },
+        {
+          "name": "Health & Nursing Care Insurance (Kyokai Kenpo)",
+          "category": "health",
+          "ratePct": 5.8,
+          "annualCapLocal": 16680000,
+          "appliesToBonus": true,
+          "note": "~5.0% health (Tokyo) + ~0.8% nursing care (age 40–64), capped at ¥1.39M/mo."
+        },
+        {
+          "name": "Employment Insurance & Child Allowance",
+          "category": "unemployment",
+          "ratePct": 1.31,
+          "appliesToBonus": true,
+          "note": "0.95% Koyo Hoken unemployment + 0.36% Kodomo Kosodate child allowance."
+        },
+        {
+          "name": "Workers' Accident Compensation (Rosai Hoken)",
+          "category": "workers_comp",
+          "ratePct": 0.3,
+          "appliesToBonus": true,
+          "note": "0.25%–0.30% office/tech employer-only insurance."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "Shoyo bonuses customary, not statutory",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "Summer/Winter bonuses are traditional in Japanese firms but not mandated by the Labor Standards Act."
+      },
+      "statutoryLeaveDays": 10,
+      "publicHolidays": 16,
+      "severanceAndNotice": "30 days statutory notice; dismissal protections are very strict under Japanese case law—mutual resignation agreements (Taishoku Kansho) are standard.",
+      "typicalOnboardingDays": "7–10 business days",
+      "eorComplexity": "High",
+      "sourceNotes": "Japan Pension Service (Nenkin), Kyokai Kenpo Tokyo 2026 Rates, & MHLW."
+    },
+    {
+      "slug": "south-korea",
+      "name": "South Korea",
+      "iso2": "KR",
+      "region": "APAC",
+      "currencyCode": "KRW",
+      "currencySymbol": "₩",
+      "usdToLocalRate": 1390,
+      "defaultSalaryUsd": 72000,
+      "employerContributions": [
+        {
+          "name": "National Pension (NPS)",
+          "category": "pension",
+          "ratePct": 4.5,
+          "annualCapLocal": 76440000,
+          "appliesToBonus": true,
+          "note": "4.5% employer share (reform discussions gradual) capped at ~₩6.37M/mo standard income ceiling."
+        },
+        {
+          "name": "National Health + Long-Term Care",
+          "category": "health",
+          "ratePct": 4,
+          "appliesToBonus": true,
+          "note": "~3.545% Health + ~0.46% Long-Term Care employer share."
+        },
+        {
+          "name": "Employment & Industrial Accident Insurance",
+          "category": "unemployment",
+          "ratePct": 1.9,
+          "appliesToBonus": true,
+          "note": "1.15% Employment Insurance (0.9% + 0.25% stability) + ~0.75% office Accident Insurance."
+        },
+        {
+          "name": "Statutory Severance Reserve (Toejikgeum 1/12)",
+          "category": "social",
+          "ratePct": 8.33,
+          "appliesToBonus": true,
+          "note": "Mandatory 1 month of average wage per year of service (8.33% accrual) vested after 1 year regardless of termination reason."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "None (8.33% goes to Severance/IRP)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "No statutory 13th month bonus, though statutory 8.33% retirement/severance pay functions similarly as deferred compensation."
+      },
+      "statutoryLeaveDays": 15,
+      "publicHolidays": 15,
+      "severanceAndNotice": "30 days notice; strict 'just cause' dismissal rules under Labor Standards Act + mandatory 1 month Toejikgeum severance per year of tenure.",
+      "typicalOnboardingDays": "5–7 business days",
+      "eorComplexity": "High",
+      "sourceNotes": "National Pension Service (NPS) & Ministry of Employment and Labor (MOEL) Korea 2026."
+    },
+    {
+      "slug": "vietnam",
+      "name": "Vietnam",
+      "iso2": "VN",
+      "region": "APAC",
+      "currencyCode": "VND",
+      "currencySymbol": "₫",
+      "usdToLocalRate": 25400,
+      "defaultSalaryUsd": 34000,
+      "employerContributions": [
+        {
+          "name": "Social Insurance (BHXH)",
+          "category": "pension",
+          "ratePct": 17.5,
+          "annualCapLocal": 561600000,
+          "appliesToBonus": false,
+          "note": "17.5% (14% retirement, 3% sickness/maternity, 0.5% accident) capped at 20× reference base (~VND 46.8M/mo)."
+        },
+        {
+          "name": "Health Insurance (BHYT)",
+          "category": "health",
+          "ratePct": 3,
+          "annualCapLocal": 561600000,
+          "appliesToBonus": false,
+          "note": "3.0% employer share capped at 20× reference base (~VND 46.8M/mo)."
+        },
+        {
+          "name": "Unemployment Insurance (BHTN)",
+          "category": "unemployment",
+          "ratePct": 1,
+          "annualCapLocal": 1190400000,
+          "appliesToBonus": false,
+          "note": "1.0% capped at 20× Region I minimum wage (~VND 99.2M/mo)."
+        },
+        {
+          "name": "Trade Union Fee (Kinh phí Công đoàn)",
+          "category": "social",
+          "ratePct": 2,
+          "annualCapLocal": 561600000,
+          "appliesToBonus": false,
+          "note": "Mandatory 2.0% employer trade union levy on social-insurance salary base."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "Tet 13th month customary (not statutory)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "13th-month Tet bonus is not strictly mandated by the Labor Code, though ~90% of tech employers include it in offer expectations."
+      },
+      "statutoryLeaveDays": 12,
+      "publicHolidays": 11,
+      "severanceAndNotice": "30–45 days notice depending on contract type; severance allowance (0.5 month/yr) applies only to years not covered by Unemployment Insurance.",
+      "typicalOnboardingDays": "5–7 business days",
+      "eorComplexity": "Moderate",
+      "sourceNotes": "Vietnam Social Security (VSS) 2026 & Vietnam Labor Code 2019."
+    },
+    {
+      "slug": "malaysia",
+      "name": "Malaysia",
+      "iso2": "MY",
+      "region": "APAC",
+      "currencyCode": "MYR",
+      "currencySymbol": "RM",
+      "usdToLocalRate": 4.42,
+      "defaultSalaryUsd": 42000,
+      "employerContributions": [
+        {
+          "name": "EPF Provident Fund (KWSP >=RM5k/mo)",
+          "category": "pension",
+          "ratePct": 12,
+          "appliesToBonus": true,
+          "note": "12.0% uncapped for monthly wages >RM5,000 (13.0% for <=RM5,000); 2% rule for foreign workers."
+        },
+        {
+          "name": "SOCSO (PERKESO) & EIS",
+          "category": "social",
+          "ratePct": 1.95,
+          "annualCapLocal": 72000,
+          "appliesToBonus": false,
+          "note": "1.75% SOCSO + 0.20% Employment Insurance System, capped at RM6,000/month ceiling."
+        },
+        {
+          "name": "HRD Corp Levy (HRDF)",
+          "category": "social",
+          "ratePct": 1,
+          "appliesToBonus": false,
+          "note": "1.0% training levy on Malaysian payrolls with 10+ local staff (standard on EORs)."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "None (12 months)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "No mandatory 13th-month salary in Malaysia."
+      },
+      "statutoryLeaveDays": 8,
+      "publicHolidays": 15,
+      "severanceAndNotice": "4–8 weeks statutory notice; statutory retrenchment benefits apply only to employees covered under Employment Act thresholds (or contractual).",
+      "typicalOnboardingDays": "3–5 business days",
+      "eorComplexity": "Standard",
+      "sourceNotes": "KWSP EPF Schedule, PERKESO RM6,000 Wage Ceiling, & HRD Corp Malaysia."
+    },
+    {
+      "slug": "indonesia",
+      "name": "Indonesia",
+      "iso2": "ID",
+      "region": "APAC",
+      "currencyCode": "IDR",
+      "currencySymbol": "Rp",
+      "usdToLocalRate": 15900,
+      "defaultSalaryUsd": 32000,
+      "employerContributions": [
+        {
+          "name": "BPJS Ketenagakerjaan (JHT 3.7% + JKK/JKM 0.54%)",
+          "category": "pension",
+          "ratePct": 4.24,
+          "appliesToBonus": false,
+          "note": "3.7% Old Age Savings + 0.24%–0.54% work injury/death, uncapped."
+        },
+        {
+          "name": "BPJS Pension (JP)",
+          "category": "pension",
+          "ratePct": 2,
+          "annualCapLocal": 126500000,
+          "appliesToBonus": false,
+          "note": "2.0% employer pension capped at ~Rp10.54M/month ceiling."
+        },
+        {
+          "name": "BPJS Kesehatan Health Insurance",
+          "category": "health",
+          "ratePct": 4,
+          "annualCapLocal": 144000000,
+          "appliesToBonus": false,
+          "note": "4.0% employer health share capped at Rp12M/month ceiling."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": true,
+        "monthsTotal": 13,
+        "bonusLabel": "THR Religious Holiday Allowance",
+        "bonusPctOfAnnualBase": 8.33,
+        "notes": "Tunjangan Hari Raya (THR) equal to 1 month of salary is mandatory for employees with >=12 months service (prorated after 1 month)."
+      },
+      "statutoryLeaveDays": 12,
+      "publicHolidays": 16,
+      "severanceAndNotice": "Fixed-term (PKWT) contracts carry end-of-contract compensation (1 mo/yr); permanent (PKWTT) dismissals under PP 35/2021 require statutory severance + service pay.",
+      "typicalOnboardingDays": "5–7 business days",
+      "eorComplexity": "Moderate",
+      "sourceNotes": "BPJS Ketenagakerjaan / Kesehatan 2026 & Government Regulation PP 35/2021."
+    },
+    {
+      "slug": "thailand",
+      "name": "Thailand",
+      "iso2": "TH",
+      "region": "APAC",
+      "currencyCode": "THB",
+      "currencySymbol": "฿",
+      "usdToLocalRate": 34.5,
+      "defaultSalaryUsd": 38000,
+      "employerContributions": [
+        {
+          "name": "Social Security Fund (SSF)",
+          "category": "social",
+          "ratePct": 5,
+          "annualCapLocal": 210000,
+          "appliesToBonus": false,
+          "note": "5.0% capped at ฿17,500/mo wage ceiling (2026 gradual step-up from ฿15k; max ~฿10,500/yr)."
+        },
+        {
+          "name": "Workmen's Compensation Fund (WCF)",
+          "category": "workers_comp",
+          "ratePct": 0.2,
+          "annualCapLocal": 240000,
+          "appliesToBonus": false,
+          "note": "0.20% office rate capped at ฿240,000/yr (max ฿480/yr)."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "None (12 months)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "No statutory 13th-month bonus in Thailand."
+      },
+      "statutoryLeaveDays": 6,
+      "publicHolidays": 13,
+      "severanceAndNotice": "1 pay-cycle notice; statutory severance ranges from 30 days (120d–1yr) up to 400 days pay (20+ yrs) upon termination without cause.",
+      "typicalOnboardingDays": "3–5 business days",
+      "eorComplexity": "Standard",
+      "sourceNotes": "Thailand Social Security Office (SSO) 2026 Ceiling & Labor Protection Act."
+    },
+    {
+      "slug": "taiwan",
+      "name": "Taiwan",
+      "iso2": "TW",
+      "region": "APAC",
+      "currencyCode": "TWD",
+      "currencySymbol": "NT$",
+      "usdToLocalRate": 32.2,
+      "defaultSalaryUsd": 62000,
+      "employerContributions": [
+        {
+          "name": "Labor Insurance + Employment Insurance",
+          "category": "social",
+          "ratePct": 8.75,
+          "annualCapLocal": 549600,
+          "appliesToBonus": false,
+          "note": "70% employer share of ~12.5% combined rate, capped at NT$45,800/month salary grade."
+        },
+        {
+          "name": "National Health Insurance (NHI)",
+          "category": "health",
+          "ratePct": 4.91,
+          "annualCapLocal": 2634000,
+          "appliesToBonus": false,
+          "note": "60% of 5.17% × 1.58 avg dependent multiplier = ~4.91% effective, capped at NT$219,500/mo."
+        },
+        {
+          "name": "New Labor Pension (LPA 6%)",
+          "category": "pension",
+          "ratePct": 6,
+          "annualCapLocal": 1800000,
+          "appliesToBonus": false,
+          "note": "Mandatory 6.0% monthly pension deposit capped at NT$150,000/month."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "Lunar New Year bonus customary (not statutory)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "13th/14th month Lunar New Year bonuses are culturally common in Taiwan's tech sector, though not mandated by the Labor Standards Act."
+      },
+      "statutoryLeaveDays": 7,
+      "publicHolidays": 12,
+      "severanceAndNotice": "10–30 days notice; termination requires statutory cause (redundancy/inability) with 0.5 month severance per year of service (capped at 6 months).",
+      "typicalOnboardingDays": "5–7 business days",
+      "eorComplexity": "Moderate",
+      "sourceNotes": "Bureau of Labor Insurance (BLI) Taiwan & NHIA 2026 Premium Brackets."
+    },
+    {
+      "slug": "new-zealand",
+      "name": "New Zealand",
+      "iso2": "NZ",
+      "region": "APAC",
+      "currencyCode": "NZD",
+      "currencySymbol": "NZ$",
+      "usdToLocalRate": 1.67,
+      "defaultSalaryUsd": 88000,
+      "employerContributions": [
+        {
+          "name": "KiwiSaver Employer Contribution (3.5% Apr 2026)",
+          "category": "pension",
+          "ratePct": 3.5,
+          "appliesToBonus": true,
+          "note": "Increases from 3.0% to 3.5% in April 2026 (and 4.0% in 2028) uncapped (incl. ESCT tax)."
+        },
+        {
+          "name": "ACC Work Account Levy",
+          "category": "workers_comp",
+          "ratePct": 0.65,
+          "annualCapLocal": 152790,
+          "appliesToBonus": true,
+          "note": "Employer accident compensation levy (~0.5%–0.8% office) capped at ~NZ$152,790/yr."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "None (12 months)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "No mandatory 13th-month salary; note 8% holiday pay accrues on casual or short-term pay."
+      },
+      "statutoryLeaveDays": 20,
+      "publicHolidays": 12,
+      "severanceAndNotice": "2–4 weeks notice typical; good-faith consultation required for restructuring/redundancy, with no statutory severance unless written in contract.",
+      "typicalOnboardingDays": "3–5 business days",
+      "eorComplexity": "Standard",
+      "sourceNotes": "Inland Revenue NZ (IRD) KiwiSaver 2026 Schedule & ACC Work Levy Rates."
+    },
+    {
+      "slug": "uae",
+      "name": "United Arab Emirates",
+      "iso2": "AE",
+      "region": "MEA",
+      "currencyCode": "AED",
+      "currencySymbol": "AED ",
+      "usdToLocalRate": 3.6725,
+      "defaultSalaryUsd": 105000,
+      "employerContributions": [
+        {
+          "name": "Expat End-of-Service Gratuity (21d/yr Accrual)",
+          "category": "social",
+          "ratePct": 5.75,
+          "appliesToBonus": false,
+          "note": "21 days of Basic Salary per year for years 1–5 (30 days/yr after yr 5). Shown as ~5.75% accrual on full gross (lower if basic = 60%)."
+        },
+        {
+          "name": "Mandatory Health Insurance & Visa Amortization Est.",
+          "category": "health",
+          "ratePct": 2,
+          "appliesToBonus": false,
+          "note": "Indicative allocation for mandatory Dubai/Abu Dhabi employer health coverage + 2-yr residence visa/EID amortization."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "None (0% personal income tax)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "No mandatory 13th month; expatriate employees pay 0% personal income tax and 0% social security (GCC nationals have 12.5%–15% GPSSA)."
+      },
+      "statutoryLeaveDays": 22,
+      "publicHolidays": 13,
+      "severanceAndNotice": "30–90 days notice under Federal Decree-Law No. 33/2021; End-of-Service Gratuity (or voluntary DIFC/MOHRE savings scheme) owed after 1 year of service.",
+      "typicalOnboardingDays": "10–20 business days (visa dependent)",
+      "eorComplexity": "Moderate",
+      "sourceNotes": "UAE MOHRE Federal Decree-Law No. 33 of 2021 & GPSSA / Dubai DHA Insurance Mandate."
+    },
+    {
+      "slug": "israel",
+      "name": "Israel",
+      "iso2": "IL",
+      "region": "MEA",
+      "currencyCode": "ILS",
+      "currencySymbol": "₪",
+      "usdToLocalRate": 3.72,
+      "defaultSalaryUsd": 115000,
+      "employerContributions": [
+        {
+          "name": "Bituach Leumi (National Insurance Higher Tier)",
+          "category": "social",
+          "ratePct": 7.6,
+          "annualCapLocal": 608340,
+          "appliesToBonus": true,
+          "note": "3.55% below 60% avg wage, 7.60% above up to ~₪50,695/month ceiling."
+        },
+        {
+          "name": "Mandatory Pension + Severance (Pitzuim) Fund",
+          "category": "pension",
+          "ratePct": 12.5,
+          "appliesToBonus": false,
+          "note": "6.5% statutory pension + 6.0%–8.33% Section 14 severance deposit (8.33% is standard in tech)."
+        },
+        {
+          "name": "Keren Hishtalmut (Tech Market Standard Study Fund)",
+          "category": "social",
+          "ratePct": 7.5,
+          "annualCapLocal": 188544,
+          "appliesToBonus": false,
+          "note": "Not statutory by law, but near-universal 7.5% employer contribution up to ₪15,712/mo tax-free ceiling in Israeli tech."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "Dmei Havra'a (Recreation Pay ~₪2.1k–4.2k/yr)",
+        "bonusPctOfAnnualBase": 0.7,
+        "notes": "No 13th month; statutory Dmei Havra'a convalescence pay adds ~5–10 days × ~₪418/day once per year."
+      },
+      "statutoryLeaveDays": 12,
+      "publicHolidays": 9,
+      "severanceAndNotice": "1 month notice after 1 year; Section 14 arrangement releases monthly 8.33% Pitzuim deposits as full severance settlement upon any termination after hearing (Shimu'a).",
+      "typicalOnboardingDays": "5–7 business days",
+      "eorComplexity": "Moderate",
+      "sourceNotes": "Bituach Leumi 2026 Brackets & Israeli Expansion Order on Comprehensive Pension (Section 14)."
+    },
+    {
+      "slug": "south-africa",
+      "name": "South Africa",
+      "iso2": "ZA",
+      "region": "MEA",
+      "currencyCode": "ZAR",
+      "currencySymbol": "R",
+      "usdToLocalRate": 18.1,
+      "defaultSalaryUsd": 52000,
+      "employerContributions": [
+        {
+          "name": "Unemployment Insurance Fund (UIF)",
+          "category": "unemployment",
+          "ratePct": 1,
+          "annualCapLocal": 212544,
+          "appliesToBonus": true,
+          "note": "1.0% employer share capped at R17,712/month (R2,125/yr max)."
+        },
+        {
+          "name": "Skills Development Levy (SDL)",
+          "category": "social",
+          "ratePct": 1,
+          "appliesToBonus": true,
+          "note": "1.0% uncapped levy payable when total employer payroll > R500,000/yr (applies to EORs)."
+        },
+        {
+          "name": "COIDA Workman's Compensation",
+          "category": "workers_comp",
+          "ratePct": 0.75,
+          "annualCapLocal": 597328,
+          "appliesToBonus": true,
+          "note": "Statutory occupational injury fund (~0.5%–1.0% office rate) up to COIDA earnings cap."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "None (12 months)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "No mandatory 13th-month salary in South Africa."
+      },
+      "statutoryLeaveDays": 15,
+      "publicHolidays": 12,
+      "severanceAndNotice": "1–4 weeks statutory notice (1 month contractual standard). Operational retrenchment requires CCMA-compliant consultation and 1 week severance per completed year.",
+      "typicalOnboardingDays": "3–5 business days",
+      "eorComplexity": "Standard",
+      "sourceNotes": "SARS UIF/SDL 2026 Rules & Basic Conditions of Employment Act (BCEA)."
+    },
+    {
+      "slug": "egypt",
+      "name": "Egypt",
+      "iso2": "EG",
+      "region": "MEA",
+      "currencyCode": "EGP",
+      "currencySymbol": "E£",
+      "usdToLocalRate": 49.5,
+      "defaultSalaryUsd": 24000,
+      "employerContributions": [
+        {
+          "name": "NOSI Employer Social Insurance",
+          "category": "pension",
+          "ratePct": 18.75,
+          "annualCapLocal": 174000,
+          "appliesToBonus": true,
+          "note": "18.75% employer social insurance capped at monthly insurable wage ceiling (~E£14,500/mo = E£174k/yr est. 2026)."
+        },
+        {
+          "name": "Training & Emergency Workers Funds",
+          "category": "social",
+          "ratePct": 1,
+          "appliesToBonus": false,
+          "note": "1.0% combined allocation for Labor Law training/emergency levies where applicable."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "None (annual 3%–7% increment rule)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "No mandatory 13th month, though Egyptian Labor Law requires a minimum annual increment (3% of social insurance wage)."
+      },
+      "statutoryLeaveDays": 21,
+      "publicHolidays": 14,
+      "severanceAndNotice": "2–3 months notice for indefinite contracts; unfair dismissal carries minimum 2 months pay per year of service, making fixed-term contracts standard.",
+      "typicalOnboardingDays": "5–10 business days",
+      "eorComplexity": "Moderate",
+      "sourceNotes": "National Organization for Social Insurance (NOSI) Egypt Law No. 148/2019 (2026 Ceiling)."
+    },
+    {
+      "slug": "nigeria",
+      "name": "Nigeria",
+      "iso2": "NG",
+      "region": "MEA",
+      "currencyCode": "NGN",
+      "currencySymbol": "₦",
+      "usdToLocalRate": 1650,
+      "defaultSalaryUsd": 28000,
+      "employerContributions": [
+        {
+          "name": "PenCom Contributory Pension (Employer)",
+          "category": "pension",
+          "ratePct": 10,
+          "appliesToBonus": false,
+          "note": "10.0% minimum employer pension on Basic + Housing + Transport (~80%–100% of monthly emoluments)."
+        },
+        {
+          "name": "NSITF Employees' Compensation",
+          "category": "workers_comp",
+          "ratePct": 1,
+          "appliesToBonus": true,
+          "note": "1.0% uncapped statutory workplace injury insurance."
+        },
+        {
+          "name": "ITF Industrial Training Fund",
+          "category": "social",
+          "ratePct": 1,
+          "appliesToBonus": true,
+          "note": "1.0% annual payroll levy (applies to employers with 5+ staff or >=₦50M turnover, incl. EORs)."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "None (12 months)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "No mandatory 13th-month salary in Nigerian labor law."
+      },
+      "statutoryLeaveDays": 6,
+      "publicHolidays": 11,
+      "severanceAndNotice": "1 week to 1 month statutory notice; contracts typically set 1 month notice and market-standard 15–20 days PTO.",
+      "typicalOnboardingDays": "3–5 business days",
+      "eorComplexity": "Standard",
+      "sourceNotes": "PenCom Pension Reform Act, NSITF ECA 2010, & ITF Nigeria Guidelines."
+    },
+    {
+      "slug": "kenya",
+      "name": "Kenya",
+      "iso2": "KE",
+      "region": "MEA",
+      "currencyCode": "KES",
+      "currencySymbol": "KSh ",
+      "usdToLocalRate": 129,
+      "defaultSalaryUsd": 30000,
+      "employerContributions": [
+        {
+          "name": "NSSF Tier I & II Employer Pension (2026 Phase)",
+          "category": "pension",
+          "ratePct": 6,
+          "annualCapLocal": 864000,
+          "appliesToBonus": false,
+          "note": "6.0% employer match capped at Upper Earnings Limit (~KSh 72,000/mo = KSh 4,320/mo max in Year 3/4 phase)."
+        },
+        {
+          "name": "Affordable Housing Levy (AHL)",
+          "category": "social",
+          "ratePct": 1.5,
+          "appliesToBonus": true,
+          "note": "1.50% uncapped employer Affordable Housing Levy (matched 1.5% by employee)."
+        },
+        {
+          "name": "WIBA Work Injury & NITA Training Levy",
+          "category": "workers_comp",
+          "ratePct": 0.75,
+          "appliesToBonus": false,
+          "note": "Mandatory WIBA work injury insurance (~0.75%) + flat KSh 50/mo NITA levy."
+        }
+      ],
+      "mandatoryBonus": {
+        "hasMandatoryBonus": false,
+        "monthsTotal": 12,
+        "bonusLabel": "None (12 months)",
+        "bonusPctOfAnnualBase": 0,
+        "notes": "No mandatory 13th-month salary in Kenya."
+      },
+      "statutoryLeaveDays": 21,
+      "publicHolidays": 11,
+      "severanceAndNotice": "28 days notice; redundancy requires 30 days notice to employee & labor officer plus 15 days severance pay per completed year.",
+      "typicalOnboardingDays": "3–5 business days",
+      "eorComplexity": "Standard",
+      "sourceNotes": "NSSF Kenya Act 2013 Phased Limits, KRA Affordable Housing Act 2024/2026, & Employment Act."
+    }
+  ],
+  "providers": [
+    {
+      "slug": "deel",
+      "name": "Deel",
+      "shortName": "Deel",
+      "tagline": "Market-leading EOR + global payroll & contractor suite across 150+ countries.",
+      "officialUrl": "https://www.deel.com/pricing/",
+      "monthlyListFeeUsd": 599,
+      "annualMonthlyFeeUsd": 599,
+      "priceLabel": "$599/mo",
+      "depositMonths": 1.5,
+      "depositPolicySummary": "Typically 1–2 months gross + employer tax deposit depending on jurisdiction & credit check.",
+      "fxSpreadPct": 1.5,
+      "fxSpreadNotes": "Indicative ~1.0%–2.0% FX spread depending on funding rail, currency corridor, and treasury volume.",
+      "contractorFeeUsd": 49,
+      "entityModel": "Hybrid (Owned + Partner)",
+      "countriesCovered": "150+ countries (110+ owned entities)",
+      "bestFor": "Fast-scaling companies wanting EOR, contractors, immigration, and global payroll in one system.",
+      "pros": [
+        "Largest owned-entity footprint (110+ countries) with rapid 2–5 day onboarding in tier-1 hubs",
+        "Unified workflows for EOR, AOR/contractors ($49/mo), visa sponsorship, and equipment",
+        "Strong automated compliance alerts, HRIS integrations, and Deel Card payouts"
+      ],
+      "cons": [
+        "List price ($599/mo) sits at the premium end for teams under 10 seats without volume discounts",
+        "Security deposits (1–2 months) tie up working capital in high-severance countries",
+        "Support quality can vary between standard tiers and dedicated CSM enterprise plans"
+      ],
+      "pricingNotes": "Public list price starts at $599/employee/month for EOR and $49/month for contractors. Volume discounts typically unlock at 10–25+ seats.",
+      "sourceNotes": "Deel public pricing page (2026–2027) & standard commercial deposit schedules."
+    },
+    {
+      "slug": "remote",
+      "name": "Remote",
+      "shortName": "Remote",
+      "tagline": "Owned-entity EOR specialist built around IP protection and predictable annual pricing.",
+      "officialUrl": "https://remote.com/pricing",
+      "monthlyListFeeUsd": 699,
+      "annualMonthlyFeeUsd": 599,
+      "priceLabel": "$599/mo annual ($699 mo)",
+      "depositMonths": 1,
+      "depositPolicySummary": "Typically 1 month gross + employer tax deposit (lower in select low-risk countries).",
+      "fxSpreadPct": 1.5,
+      "fxSpreadNotes": "Indicative ~1.0%–2.0% FX conversion spread over mid-market spot depending on currency.",
+      "contractorFeeUsd": 29,
+      "entityModel": "Owned-Entity Network",
+      "countriesCovered": "80+ owned-entity countries",
+      "bestFor": "IP-sensitive software & R&D teams prioritizing 100% owned entities and lower contractor fees ($29/mo).",
+      "pros": [
+        "100% owned-entity infrastructure in covered countries—zero third-party EOR sub-processors",
+        "Strong IP Guard assignment clauses tailored to local patent/copyright statutes",
+        "Lower contractor management fee ($29/mo) and transparent $599/mo annual EOR rate"
+      ],
+      "cons": [
+        "Month-to-month billing jumps to $699/mo ($1,200/yr premium per seat over annual)",
+        "Smaller total country count (~80+) compared to partner-aggregator models (150–185)",
+        "Less flexible for rapid ad-hoc hires in niche emerging markets without an owned entity"
+      ],
+      "pricingNotes": "Public pricing is $599/employee/month when billed annually ($7,188/yr) or $699/month month-to-month. Contractor management is $29/month.",
+      "sourceNotes": "Remote.com public pricing & Fair Price Guarantee disclosures (2026–2027)."
+    },
+    {
+      "slug": "oyster",
+      "name": "Oyster HR",
+      "shortName": "Oyster",
+      "tagline": "People-centric EOR & global benefits platform with transparent salary insights.",
+      "officialUrl": "https://www.oysterhr.com/pricing",
+      "monthlyListFeeUsd": 699,
+      "annualMonthlyFeeUsd": 599,
+      "priceLabel": "$599/mo annual ($699 mo)",
+      "depositMonths": 1,
+      "depositPolicySummary": "Typically 1 month gross + employer tax deposit (country-specific variations apply).",
+      "fxSpreadPct": 1.75,
+      "fxSpreadNotes": "Indicative ~1.5%–2.0% FX spread on multi-currency funding depending on corridor.",
+      "contractorFeeUsd": 29,
+      "entityModel": "Hybrid (Owned + Partner)",
+      "countriesCovered": "180+ countries",
+      "bestFor": "Distributed People/HR teams valuing global benefits packages, equity guides, and clean UX.",
+      "pros": [
+        "Strong global employee experience, curated localized health/benefits tiers, and salary benchmark tools",
+        "Competitive $29/mo contractor pricing and $599/mo annual EOR pricing",
+        "Broad 180+ country coverage via owned entities plus vetted local partners"
+      ],
+      "cons": [
+        "Month-to-month EOR rate is $699/mo, matching Remote's higher non-annual rate",
+        "Relies on partner ICPs in long-tail countries, which can lengthen onboarding or termination SLAs",
+        "FX spreads and off-cycle payroll fees can add hidden friction for small teams"
+      ],
+      "pricingNotes": "Published pricing is $599/month billed annually ($7,188/yr) or $699/month billed monthly; contractors at $29/month (first 30 days free promo periods vary).",
+      "sourceNotes": "Oyster HR public pricing page (2026–2027) & global benefits disclosures."
+    },
+    {
+      "slug": "multiplier",
+      "name": "Multiplier",
+      "shortName": "Multiplier",
+      "tagline": "Cost-efficient global EOR ($459/mo annual; $499/mo monthly) with deep APAC, Europe, and LATAM coverage.",
+      "officialUrl": "https://www.usemultiplier.com/pricing",
+      "monthlyListFeeUsd": 499,
+      "annualMonthlyFeeUsd": 459,
+      "priceLabel": "$459/mo",
+      "depositMonths": 1,
+      "depositPolicySummary": "Typically 1 month deposit (often negotiable or waived for multi-seat annual contracts).",
+      "fxSpreadPct": 1.5,
+      "fxSpreadNotes": "Indicative ~1.25%–1.75% FX conversion spread over spot rates.",
+      "contractorFeeUsd": 40,
+      "entityModel": "Hybrid (Owned + Partner)",
+      "countriesCovered": "150+ countries",
+      "bestFor": "Cost-conscious teams hiring 3–50+ employees across APAC, Europe, and LATAM seeking 23% fee savings vs. $599/mo leaders.",
+      "pros": [
+        "Significantly lower EOR Core fee ($459/mo annual / $499/mo monthly vs $599/mo)—saving $1,680/seat annually on annual plans",
+        "Strong APAC and European localized compliance, ESOP/equity guidance, and multi-currency payroll",
+        "Flexible deposit negotiations and fast onboarding in Singapore, India, Philippines, and EU"
+      ],
+      "cons": [
+        "Smaller ecosystem of native HRIS/IT device add-ons than Rippling or Deel",
+        "Partner entities are used in some non-core countries",
+        "Contractor fee ($40/mo) is slightly higher than Remote/Oyster ($29/mo)"
+      ],
+      "pricingNotes": "Published EOR Core pricing is $459/employee/month billed annually ($499/month billed monthly) and contractors at $40/month, making it a strong mid-market value leader.",
+      "sourceNotes": "Multiplier public pricing disclosures (verified 2026-12-16)."
+    },
+    {
+      "slug": "pebl",
+      "name": "Pebl (Velocity Global)",
+      "shortName": "Pebl",
+      "tagline": "Enterprise-grade global EOR & compliance (formerly Velocity Global) across 185+ countries.",
+      "officialUrl": "https://hellopebl.com/eor-pricing/",
+      "monthlyListFeeUsd": 599,
+      "annualMonthlyFeeUsd": 549,
+      "priceLabel": "$599/mo est. (Custom)",
+      "depositMonths": 1.5,
+      "depositPolicySummary": "Typically 1.5–2 months deposit on standard contracts (credit-assessed waivers for enterprise).",
+      "fxSpreadPct": 1.75,
+      "fxSpreadNotes": "Indicative ~1.5%–2.0% FX markup on cross-border invoice settlement.",
+      "contractorFeeUsd": 49,
+      "entityModel": "Hybrid (Owned + Partner)",
+      "countriesCovered": "185+ countries",
+      "bestFor": "Mid-market & enterprise firms needing high-touch compliance, M&A transitions, and 185+ country reach.",
+      "pros": [
+        "Deep enterprise compliance track record and high-touch regional HR/legal advisory",
+        "Covers 185+ countries with specialized M&A carve-out and immigration support",
+        "Custom enterprise volume tiers can bring rates below $549/mo at scale"
+      ],
+      "cons": [
+        "Quote-based enterprise pricing lacks the instant self-serve transparency of RemoFirst or Multiplier",
+        "Higher typical deposit requirement (1.5–2 months) for smaller startups",
+        "Less developer-oriented API/IT automation than Rippling or Deel"
+      ],
+      "pricingNotes": "Pebl (rebranded from Velocity Global) uses custom commercial quotes anchored near $599/mo list (est. ~$549/mo on annual/multi-seat bundles). Always request a formal written quote.",
+      "sourceNotes": "Pebl / Velocity Global public service disclosures & market benchmarks (2026–2027)."
+    },
+    {
+      "slug": "remofirst",
+      "name": "RemoFirst",
+      "shortName": "RemoFirst",
+      "tagline": "Budget-first EOR ($199/mo) built on a global partner network across 180+ countries.",
+      "officialUrl": "https://www.remofirst.com/pricing",
+      "monthlyListFeeUsd": 199,
+      "annualMonthlyFeeUsd": 199,
+      "priceLabel": "$199/mo",
+      "depositMonths": 1,
+      "depositPolicySummary": "Typically 1 month gross + employer tax deposit; select countries may vary.",
+      "fxSpreadPct": 2,
+      "fxSpreadNotes": "Indicative ~1.75%–2.25% FX spread—always compare net local payout vs platform fee savings.",
+      "contractorFeeUsd": 25,
+      "entityModel": "Partner-Network Aggregator",
+      "countriesCovered": "180+ countries",
+      "bestFor": "Bootstrapped startups & SMBs optimizing strictly for the lowest per-seat EOR platform fee.",
+      "pros": [
+        "Lowest headline EOR price in the market ($199/mo)—saving $4,800/year per seat vs $599/mo peers",
+        "Lowest contractor fee ($25/mo) with 180+ country availability",
+        "Simple onboarding without enterprise minimums"
+      ],
+      "cons": [
+        "Partner-network aggregator model means local contracts run through third-party ICPs rather than RemoFirst-owned entities",
+        "Potentially higher FX spread (~2.0% est.) can offset part of the fee discount on high-salary hires ($120k+)",
+        "Fewer native HRIS, equity administration, and automated IT/MDM integrations"
+      ],
+      "pricingNotes": "Public list pricing starts at $199/employee/month for EOR and $25/contractor/month. Note that some complex countries or visa cases carry add-on pass-through fees.",
+      "sourceNotes": "RemoFirst public pricing page (2026–2027)."
+    },
+    {
+      "slug": "papaya-global",
+      "name": "Papaya Global",
+      "shortName": "Papaya Global",
+      "tagline": "Unified global payroll, EOR (from $499/mo), and J.P. Morgan-backed cross-border payments.",
+      "officialUrl": "https://www.papayaglobal.com/pricing/",
+      "monthlyListFeeUsd": 499,
+      "annualMonthlyFeeUsd": 499,
+      "priceLabel": "$499/mo",
+      "depositMonths": 1.5,
+      "depositPolicySummary": "Typically 1–2 months deposit depending on country statutory liability.",
+      "fxSpreadPct": 1.25,
+      "fxSpreadNotes": "Indicative ~1.0%–1.5% FX spread leveraging licensed payment rails (J.P. Morgan / Citi partnerships).",
+      "contractorFeeUsd": 5,
+      "entityModel": "Partner-Network Aggregator",
+      "countriesCovered": "160+ countries",
+      "bestFor": "Multi-entity finance teams consolidating EOR seats alongside existing local entity payrolls.",
+      "pros": [
+        "Strongest treasury/payment rails architecture with competitive FX spreads (~1.25% est.) and automated bank funding",
+        "Unified analytics bridging EOR employees (from $499/mo), contractors (from $5/mo), and your own local subsidiaries",
+        "Built-in NetSuite/Workday/SAP general-ledger payroll journal automation"
+      ],
+      "cons": [
+        "Relies primarily on vetted local ICP partners rather than wholly owned entities for EOR",
+        "Minimum seat commitments or enterprise onboarding fees may apply to small startups",
+        "Platform UI is geared toward payroll/finance operators rather than employee self-service"
+      ],
+      "pricingNotes": "Published EOR pricing starts from $499/employee/month, contractor management starts from $5/contractor/month (AOR from $199/mo), and Global Payroll for owned entities starts from $29/employee/month.",
+      "sourceNotes": "Papaya Global public pricing page & Workforce OS payments disclosures (verified 2026-12-16)."
+    },
+    {
+      "slug": "rippling",
+      "name": "Rippling EOR",
+      "shortName": "Rippling",
+      "tagline": "All-in-one HRIS, IT device management, and owned-entity EOR ($499–$599/mo est.).",
+      "officialUrl": "https://www.rippling.com/pricing",
+      "monthlyListFeeUsd": 599,
+      "annualMonthlyFeeUsd": 499,
+      "priceLabel": "$499–$599/mo est.",
+      "depositMonths": 1,
+      "depositPolicySummary": "Typically 1 month deposit (often streamlined for existing US Rippling Unity customers).",
+      "fxSpreadPct": 1.5,
+      "fxSpreadNotes": "Indicative ~1.25%–1.75% FX conversion spread over spot on international payroll runs.",
+      "contractorFeeUsd": 35,
+      "entityModel": "Owned-Entity Network",
+      "countriesCovered": "80+ countries (growing owned footprint)",
+      "bestFor": "US-headquartered Rippling customers wanting HR, IT/SSO/laptops, spend, and EOR in one graph.",
+      "pros": [
+        "Unmatched automation connecting EOR hiring directly to Okta/Google Workspace provisioning, MDM laptop shipping, and corporate cards",
+        "Owned-entity architecture in core international hubs",
+        "Clean single employee graph across US W-2 staff, global contractors, and EOR hires"
+      ],
+      "cons": [
+        "Requires Rippling Unity Core platform fee ($8/user/mo base typical) on top of modular pricing—quote required",
+        "Country coverage (~80+) is narrower than Deel, Oyster, or Pebl for niche emerging markets",
+        "Less transparent standalone public EOR pricing without talking to sales"
+      ],
+      "pricingNotes": "Rippling quotes modularly: EOR seats typically land between $499–$599/employee/month on annual bundles (plus Rippling Core platform base if not already a customer).",
+      "sourceNotes": "Rippling Global EOR product disclosures & 2026–2027 commercial benchmarks."
+    }
+  ]
+}
