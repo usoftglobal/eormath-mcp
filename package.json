@@ -1,7 +1,7 @@
 {
   "name": "eormath-mcp",
-  "version": "1.0.0",
-  "description": "Open-source CLI & MCP server for EORMath — global Employer of Record (Deel, Remote, Oyster, Rippling, Multiplier, RemoFirst) vs. local entity TCO, 13th-month mandatory bonuses, and statutory employer tax math across 42 countries.",
+  "version": "1.0.1",
+  "description": "Open-source CLI & MCP server for EORMath \u2014 global Employer of Record (Deel, Remote, Oyster, Rippling, Multiplier, RemoFirst) vs. local entity TCO, 13th-month mandatory bonuses, and statutory employer tax math across 42 countries.",
   "license": "MIT",
   "type": "module",
   "main": "./src/engine.js",
@@ -56,5 +56,6 @@
     "test": "node --test",
     "start": "node ./bin/cli.js mcp",
     "cli": "node ./bin/cli.js"
-  }
+  },
+  "mcpName": "io.github.usoftglobal/eormath-mcp"
 }
